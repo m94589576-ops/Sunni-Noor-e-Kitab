@@ -1,0 +1,35 @@
+
+name: sunni_noor_e_kitab
+description: Sunni Noor E Kitab - Islamic Digital Library
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.6.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # Local Settings and Storage
+  shared_preferences: ^2.5.3
+
+  # PDF Support
+  pdf: ^3.11.3
+  printing: ^5.14.2
+  flutter_pdfview: ^1.4.0
+
+  # File and Image Support
+  file_picker: ^10.1.2
+  image_picker: ^1.1.2
+  path_provider: ^2.1.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
